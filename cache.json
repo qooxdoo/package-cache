@@ -1,7 +1,7 @@
 {
   "compat": {
   },
-  "num_libraries": 592,
+  "num_libraries": 590,
   "repos": {
     "data": {
       "ITISFoundation/qx-iconfont-fontawesome5": {
@@ -2395,101 +2395,6 @@
           ]
         },
         "url": "https://api.github.com/repos/ITISFoundation/qx-osparc-theme"
-      },
-      "Ville-Software/qxtabris": {
-        "description": "A Qooxdoo server application that illustrates how Qooxdoo and Tabris.js work together",
-        "releases": {
-          "data": {
-            "v1.0.0": {
-              "comment": "First release. Contains everything needed to build a tabris mobile application using qooxdoo classes to structure the application.",
-              "id": 276187118,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "",
-                        "name": ""
-                      }
-                    ],
-                    "description": "",
-                    "homepage": "",
-                    "license": "MIT license",
-                    "name": "qxtabris",
-                    "summary": "",
-                    "version": "1.0.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "qxtabris",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^7.9.1",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.9.1"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2026-01-13T00:00:22Z",
-              "title": "v1.0.0",
-              "zip_url": "https://github.com/Ville-Software/qxtabris/archive/v1.0.0.zip"
-            }
-          },
-          "list": [
-            "v1.0.0"
-          ]
-        },
-        "url": "https://api.github.com/repos/Ville-Software/qxtabris"
-      },
-      "Ville-Software/ville.cssuc": {
-        "description": "Qooxdoo package for enabling native CSS handling of qooxdoo application UI/UX",
-        "releases": {
-          "data": {
-            "v1.0.0": {
-              "comment": "First package release.",
-              "id": 284525626,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "sqville@gmail.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "Qooxdoo package/library for enabling CSS driven UI/UX.",
-                    "homepage": "villesoftware.com",
-                    "license": "MIT license",
-                    "name": "ville.cssuc",
-                    "summary": "Qooxdoo package/library for enabling CSS driven UI/UX.",
-                    "version": "1.0.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.cssuc"
-                  },
-                  "qx_versions": "^7.9.1",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.9.1"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2026-02-09T18:47:27Z",
-              "title": "v1.0.0",
-              "zip_url": "https://github.com/Ville-Software/ville.cssuc/archive/v1.0.0.zip"
-            }
-          },
-          "list": [
-            "v1.0.0"
-          ]
-        },
-        "url": "https://api.github.com/repos/Ville-Software/ville.cssuc"
       },
       "ZenesisUK/zx.ui.accordion": {
         "description": "Accordion component set for Qooxdoo",
@@ -12298,199 +12203,6 @@
               "title": "v7.2.0",
               "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v7.2.0.zip"
             },
-            "v7.2.1": {
-              "comment": "fix typo in classname",
-              "id": 71742922,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "alexander DOT steitz AT 1und1 DOT de",
-                        "name": "Alexander Steitz (asteitz)"
-                      },
-                      {
-                        "email": "christopher DOT zuendorf AT 1und1 DOT de",
-                        "name": "Christopher Zündorf (czuendorf)"
-                      },
-                      {
-                        "email": "daniel DOT wagner AT 1und1 DOT de",
-                        "name": "Daniel Wagner (danielwagner)"
-                      },
-                      {
-                        "email": "derrell DOT lipman AT unwireduniverse DOT com",
-                        "name": "Derrell Lipman (derrell)"
-                      },
-                      {
-                        "email": "andreas DOT ecker AT 1und1 DOT de",
-                        "name": "Andreas Ecker (ecker)"
-                      },
-                      {
-                        "email": "christian DOT hagendorn AT 1und1 DOT de",
-                        "name": "Christian Hagendorn (Hagendorn)"
-                      },
-                      {
-                        "email": "Mustafa DOT Sak AT 1und1 DOT de",
-                        "name": "Mustafa Sak (msak)"
-                      },
-                      {
-                        "email": "thron7 AT users DOT sourceforge DOT net",
-                        "name": "Thomas Herchenröder (thron7)"
-                      },
-                      {
-                        "email": "tino DOT butz AT 1und1 DOT de",
-                        "name": "Tino Butz (tjbutz)"
-                      },
-                      {
-                        "email": "tristan DOT koch AT 1und1 DOT de",
-                        "name": "Tristan Koch (trkoch)"
-                      },
-                      {
-                        "email": "martin DOT wittemann AT 1und1 DOT de",
-                        "name": "Martin Wittemann (wittemann)"
-                      },
-                      {
-                        "email": "john.spackman@zenesis.com",
-                        "name": "John Spackman (johnspackman)"
-                      },
-                      {
-                        "email": "info@bibliograph.org",
-                        "name": "Christian Boulanger (cboulanger)"
-                      },
-                      {
-                        "email": "Henner.Kollmann.gmx.de",
-                        "name": "Henner Kollmann (hkollmann)"
-                      },
-                      {
-                        "email": "tobi@oetiker.ch",
-                        "name": "Tobias Oetiker (oetiker)"
-                      },
-                      {
-                        "email": "dietrich.streifert@visionet.de",
-                        "name": "Dietrich Streifert (level420)"
-                      }
-                    ],
-                    "description": "This library contains the qooxdoo Javascript framework classes for website, mobile, desktop and server.",
-                    "homepage": "http://qooxdoo.org",
-                    "keywords": [
-                      "qooxdoo",
-                      "framework",
-                      "widget",
-                      "cross-browser",
-                      "ajax"
-                    ],
-                    "license": "MIT",
-                    "name": "qooxdoo framework",
-                    "sourceViewUri": "https://github.com/qooxdoo/qooxdoo/blob/%{qxGitBranch}/framework/source/class/%{classFilePath}#L%{lineNumber}",
-                    "summary": "The qooxdoo framework library",
-                    "version": "7.2.1"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "environmentChecks": {
-                      "browser.*": "qx.bom.client.Browser",
-                      "client.idle": "qx.bom.client.Idle",
-                      "css.*": "qx.bom.client.Css",
-                      "css.animation": "qx.bom.client.CssAnimation",
-                      "css.animation.requestframe": "qx.bom.client.CssAnimation",
-                      "css.transform": "qx.bom.client.CssTransform",
-                      "css.transform.3d": "qx.bom.client.CssTransform",
-                      "css.transition": "qx.bom.client.CssTransition",
-                      "device.*": "qx.bom.client.Device",
-                      "ecmascript.*": "qx.bom.client.EcmaScript",
-                      "engine.*": "qx.bom.client.Engine",
-                      "event.*": "qx.bom.client.Event",
-                      "html.*": "qx.bom.client.Html",
-                      "html.stylesheet.*": "qx.bom.client.Stylesheet",
-                      "io.*": "qx.bom.client.Transport",
-                      "locale": "qx.bom.client.Locale",
-                      "locale.*": "qx.bom.client.Locale",
-                      "os.*": "qx.bom.client.OperatingSystem",
-                      "os.scrollBarOverlayed": "qx.bom.client.Scroll",
-                      "phonegap*": "qx.bom.client.PhoneGap",
-                      "plugin.*": "qx.bom.client.Plugin",
-                      "plugin.pdfjs": "qx.bom.client.Pdfjs",
-                      "qx.debug.io": "qx.bom.request.Script",
-                      "qx.globalErrorHandling": "qx.event.GlobalError",
-                      "qx.mobile.nativescroll": "qx.bom.client.Scroll",
-                      "qx.promise.*": "qx.Promise",
-                      "runtime.name": "qx.bom.client.Runtime",
-                      "xml.*": "qx.bom.client.Xml"
-                    },
-                    "namespace": "qx",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "webfonts": [
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIcons",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialicons-v126.eot",
-                          "qx/iconfont/MaterialIcons/materialicons-v126.woff2",
-                          "qx/iconfont/MaterialIcons/materialicons-v126.woff",
-                          "qx/iconfont/MaterialIcons/materialicons-v126.ttf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsOutlined",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.eot",
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff",
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.otf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsRound",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.eot",
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.woff",
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.otf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsSharp",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.eot",
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff",
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.otf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsDuoTone",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.eot",
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff",
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.otf"
-                        ]
-                      }
-                    ]
-                  },
-                  "qx_versions": "^7.0.0",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2022-07-11T20:21:30Z",
-              "title": "v7.2.1",
-              "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v7.2.1.zip"
-            },
             "v7.3.0": {
               "comment": "Release v7.3.0",
               "id": 81175162,
@@ -18044,6 +17756,324 @@
               "title": "v7.9.3",
               "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v7.9.3.zip"
             },
+            "v7.9.4": {
+              "comment": "Release v7.9.4",
+              "id": 472772333,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "alexander DOT steitz AT 1und1 DOT de",
+                        "name": "Alexander Steitz (asteitz)"
+                      },
+                      {
+                        "email": "christopher DOT zuendorf AT 1und1 DOT de",
+                        "name": "Christopher Zündorf (czuendorf)"
+                      },
+                      {
+                        "email": "daniel DOT wagner AT 1und1 DOT de",
+                        "name": "Daniel Wagner (danielwagner)"
+                      },
+                      {
+                        "email": "derrell DOT lipman AT unwireduniverse DOT com",
+                        "name": "Derrell Lipman (derrell)"
+                      },
+                      {
+                        "email": "andreas DOT ecker AT 1und1 DOT de",
+                        "name": "Andreas Ecker (ecker)"
+                      },
+                      {
+                        "email": "christian DOT hagendorn AT 1und1 DOT de",
+                        "name": "Christian Hagendorn (Hagendorn)"
+                      },
+                      {
+                        "email": "Mustafa DOT Sak AT 1und1 DOT de",
+                        "name": "Mustafa Sak (msak)"
+                      },
+                      {
+                        "email": "thron7 AT users DOT sourceforge DOT net",
+                        "name": "Thomas Herchenröder (thron7)"
+                      },
+                      {
+                        "email": "tino DOT butz AT 1und1 DOT de",
+                        "name": "Tino Butz (tjbutz)"
+                      },
+                      {
+                        "email": "tristan DOT koch AT 1und1 DOT de",
+                        "name": "Tristan Koch (trkoch)"
+                      },
+                      {
+                        "email": "martin DOT wittemann AT 1und1 DOT de",
+                        "name": "Martin Wittemann (wittemann)"
+                      },
+                      {
+                        "email": "john.spackman@zenesis.com",
+                        "name": "John Spackman (johnspackman)"
+                      },
+                      {
+                        "email": "info@bibliograph.org",
+                        "name": "Christian Boulanger (cboulanger)"
+                      },
+                      {
+                        "email": "Henner.Kollmann.gmx.de",
+                        "name": "Henner Kollmann (hkollmann)"
+                      },
+                      {
+                        "email": "tobi@oetiker.ch",
+                        "name": "Tobias Oetiker (oetiker)"
+                      },
+                      {
+                        "email": "dietrich.streifert@visionet.de",
+                        "name": "Dietrich Streifert (level420)"
+                      }
+                    ],
+                    "description": "This library contains the qooxdoo Javascript framework classes for website, mobile, desktop and server.",
+                    "homepage": "http://qooxdoo.org",
+                    "keywords": [
+                      "qooxdoo",
+                      "framework",
+                      "widget",
+                      "cross-browser",
+                      "ajax"
+                    ],
+                    "license": "MIT",
+                    "name": "qooxdoo framework",
+                    "sourceViewUri": "https://github.com/qooxdoo/qooxdoo/blob/%{qxGitBranch}/framework/source/class/%{classFilePath}#L%{lineNumber}",
+                    "summary": "The qooxdoo framework library",
+                    "version": "7.9.4"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "environmentChecks": {
+                      "browser.*": "qx.bom.client.Browser",
+                      "client.idle": "qx.bom.client.Idle",
+                      "css.*": "qx.bom.client.Css",
+                      "css.animation": "qx.bom.client.CssAnimation",
+                      "css.animation.requestframe": "qx.bom.client.CssAnimation",
+                      "css.transform": "qx.bom.client.CssTransform",
+                      "css.transform.3d": "qx.bom.client.CssTransform",
+                      "css.transition": "qx.bom.client.CssTransition",
+                      "device.*": "qx.bom.client.Device",
+                      "ecmascript.*": "qx.bom.client.EcmaScript",
+                      "engine.*": "qx.bom.client.Engine",
+                      "event.*": "qx.bom.client.Event",
+                      "html.*": "qx.bom.client.Html",
+                      "html.stylesheet.*": "qx.bom.client.Stylesheet",
+                      "io.*": "qx.bom.client.Transport",
+                      "locale": "qx.bom.client.Locale",
+                      "locale.*": "qx.bom.client.Locale",
+                      "os.*": "qx.bom.client.OperatingSystem",
+                      "os.scrollBarOverlayed": "qx.bom.client.Scroll",
+                      "phonegap*": "qx.bom.client.PhoneGap",
+                      "plugin.*": "qx.bom.client.Plugin",
+                      "plugin.pdfjs": "qx.bom.client.Pdfjs",
+                      "qx.debug.io": "qx.bom.request.Script",
+                      "qx.globalErrorHandling": "qx.event.GlobalError",
+                      "qx.mobile.nativescroll": "qx.bom.client.Scroll",
+                      "qx.promise.*": "qx.Promise",
+                      "runtime.name": "qx.bom.client.Runtime",
+                      "xml.*": "qx.bom.client.Xml"
+                    },
+                    "fonts": {
+                      "JosefinSlab": {
+                        "fontFaces": [
+                          {
+                            "paths": [
+                              "qx/decoration/Indigo/font/JosefinSlab-SemiBold.woff",
+                              "qx/decoration/Indigo/font/JosefinSlab-SemiBold.ttf"
+                            ]
+                          }
+                        ]
+                      },
+                      "MaterialIcons": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialicons-v126.eot",
+                              "qx/iconfont/MaterialIcons/materialicons-v126.woff2",
+                              "qx/iconfont/MaterialIcons/materialicons-v126.woff",
+                              "qx/iconfont/MaterialIcons/materialicons-v126.ttf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialicons.json"
+                      },
+                      "MaterialIconsOutlined": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Outlined"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Outlined",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.eot",
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff",
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconsoutlined.json"
+                      },
+                      "MaterialIconsRound": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Round"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Round"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Round",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.eot",
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.woff",
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconsround.json"
+                      },
+                      "MaterialIconsSharp": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Sharp"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Sharp"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Sharp",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.eot",
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff",
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconssharp.json"
+                      },
+                      "MaterialIconsTwoTone": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Two+Tone"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Two Tone"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Two Tone",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.eot",
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff",
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconstwotone.json"
+                      },
+                      "Roboto": {
+                        "css": [
+                          "https://fonts.cdnfonts.com/css/roboto"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Roboto",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.eot",
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.woff2",
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.woff",
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.ttf"
+                            ]
+                          }
+                        ]
+                      },
+                      "Roboto Mono": {
+                        "css": [
+                          "https://fonts.cdnfonts.com/css/roboto-mono"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Roboto Mono",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.eot",
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.woff2",
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.woff",
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.ttf"
+                            ]
+                          }
+                        ]
+                      },
+                      "qx.theme.classic.defaultFont": {
+                        "family": [
+                          "Lucida Grande",
+                          "Tahoma",
+                          "Verdana",
+                          "Bitstream Vera Sans",
+                          "Liberation Sans"
+                        ]
+                      },
+                      "qx.theme.indigo.defaultFont": {
+                        "family": [
+                          "Lucida Grande",
+                          "DejaVu Sans",
+                          "Verdana",
+                          "sans-serif"
+                        ]
+                      },
+                      "qx.theme.monospace": {
+                        "family": [
+                          "DejaVu Sans Mono",
+                          "Courier New",
+                          "monospace"
+                        ]
+                      }
+                    },
+                    "namespace": "qx",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.9.0 || ^7.0.0",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.9.0 || ^7.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2026-12-07T19:06:40Z",
+              "title": "v7.9.4",
+              "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v7.9.4.zip"
+            },
             "v8.0.0-beta.1": {
               "comment": "first beta of v8",
               "id": 284070931,
@@ -19004,7 +19034,6 @@
             "v7.0.0-beta.8",
             "v7.0.0-beta.9",
             "v7.2.0",
-            "v7.2.1",
             "v7.3.0",
             "v7.3.1",
             "v7.3.2",
@@ -19027,6 +19056,7 @@
             "v7.9.1",
             "v7.9.2",
             "v7.9.3",
+            "v7.9.4",
             "v8.0.0-beta.1",
             "v8.0.0-beta.2",
             "v8.0.0-beta.3"
@@ -35533,8 +35563,6 @@
       "ITISFoundation/qx-iconfont-fontawesome5",
       "ITISFoundation/qx-iconfont-material",
       "ITISFoundation/qx-osparc-theme",
-      "Ville-Software/qxtabris",
-      "Ville-Software/ville.cssuc",
       "ZenesisUK/zx.ui.accordion",
       "ZenesisUK/zx.ui.theme.Avocado",
       "adrelino/qxex",
