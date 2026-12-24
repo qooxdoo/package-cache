@@ -12203,199 +12203,6 @@
               "title": "v7.2.0",
               "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v7.2.0.zip"
             },
-            "v7.3.0": {
-              "comment": "Release v7.3.0",
-              "id": 81175162,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "alexander DOT steitz AT 1und1 DOT de",
-                        "name": "Alexander Steitz (asteitz)"
-                      },
-                      {
-                        "email": "christopher DOT zuendorf AT 1und1 DOT de",
-                        "name": "Christopher Zündorf (czuendorf)"
-                      },
-                      {
-                        "email": "daniel DOT wagner AT 1und1 DOT de",
-                        "name": "Daniel Wagner (danielwagner)"
-                      },
-                      {
-                        "email": "derrell DOT lipman AT unwireduniverse DOT com",
-                        "name": "Derrell Lipman (derrell)"
-                      },
-                      {
-                        "email": "andreas DOT ecker AT 1und1 DOT de",
-                        "name": "Andreas Ecker (ecker)"
-                      },
-                      {
-                        "email": "christian DOT hagendorn AT 1und1 DOT de",
-                        "name": "Christian Hagendorn (Hagendorn)"
-                      },
-                      {
-                        "email": "Mustafa DOT Sak AT 1und1 DOT de",
-                        "name": "Mustafa Sak (msak)"
-                      },
-                      {
-                        "email": "thron7 AT users DOT sourceforge DOT net",
-                        "name": "Thomas Herchenröder (thron7)"
-                      },
-                      {
-                        "email": "tino DOT butz AT 1und1 DOT de",
-                        "name": "Tino Butz (tjbutz)"
-                      },
-                      {
-                        "email": "tristan DOT koch AT 1und1 DOT de",
-                        "name": "Tristan Koch (trkoch)"
-                      },
-                      {
-                        "email": "martin DOT wittemann AT 1und1 DOT de",
-                        "name": "Martin Wittemann (wittemann)"
-                      },
-                      {
-                        "email": "john.spackman@zenesis.com",
-                        "name": "John Spackman (johnspackman)"
-                      },
-                      {
-                        "email": "info@bibliograph.org",
-                        "name": "Christian Boulanger (cboulanger)"
-                      },
-                      {
-                        "email": "Henner.Kollmann.gmx.de",
-                        "name": "Henner Kollmann (hkollmann)"
-                      },
-                      {
-                        "email": "tobi@oetiker.ch",
-                        "name": "Tobias Oetiker (oetiker)"
-                      },
-                      {
-                        "email": "dietrich.streifert@visionet.de",
-                        "name": "Dietrich Streifert (level420)"
-                      }
-                    ],
-                    "description": "This library contains the qooxdoo Javascript framework classes for website, mobile, desktop and server.",
-                    "homepage": "http://qooxdoo.org",
-                    "keywords": [
-                      "qooxdoo",
-                      "framework",
-                      "widget",
-                      "cross-browser",
-                      "ajax"
-                    ],
-                    "license": "MIT",
-                    "name": "qooxdoo framework",
-                    "sourceViewUri": "https://github.com/qooxdoo/qooxdoo/blob/%{qxGitBranch}/framework/source/class/%{classFilePath}#L%{lineNumber}",
-                    "summary": "The qooxdoo framework library",
-                    "version": "7.3.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "environmentChecks": {
-                      "browser.*": "qx.bom.client.Browser",
-                      "client.idle": "qx.bom.client.Idle",
-                      "css.*": "qx.bom.client.Css",
-                      "css.animation": "qx.bom.client.CssAnimation",
-                      "css.animation.requestframe": "qx.bom.client.CssAnimation",
-                      "css.transform": "qx.bom.client.CssTransform",
-                      "css.transform.3d": "qx.bom.client.CssTransform",
-                      "css.transition": "qx.bom.client.CssTransition",
-                      "device.*": "qx.bom.client.Device",
-                      "ecmascript.*": "qx.bom.client.EcmaScript",
-                      "engine.*": "qx.bom.client.Engine",
-                      "event.*": "qx.bom.client.Event",
-                      "html.*": "qx.bom.client.Html",
-                      "html.stylesheet.*": "qx.bom.client.Stylesheet",
-                      "io.*": "qx.bom.client.Transport",
-                      "locale": "qx.bom.client.Locale",
-                      "locale.*": "qx.bom.client.Locale",
-                      "os.*": "qx.bom.client.OperatingSystem",
-                      "os.scrollBarOverlayed": "qx.bom.client.Scroll",
-                      "phonegap*": "qx.bom.client.PhoneGap",
-                      "plugin.*": "qx.bom.client.Plugin",
-                      "plugin.pdfjs": "qx.bom.client.Pdfjs",
-                      "qx.debug.io": "qx.bom.request.Script",
-                      "qx.globalErrorHandling": "qx.event.GlobalError",
-                      "qx.mobile.nativescroll": "qx.bom.client.Scroll",
-                      "qx.promise.*": "qx.Promise",
-                      "runtime.name": "qx.bom.client.Runtime",
-                      "xml.*": "qx.bom.client.Xml"
-                    },
-                    "namespace": "qx",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "webfonts": [
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIcons",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialicons-v126.eot",
-                          "qx/iconfont/MaterialIcons/materialicons-v126.woff2",
-                          "qx/iconfont/MaterialIcons/materialicons-v126.woff",
-                          "qx/iconfont/MaterialIcons/materialicons-v126.ttf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsOutlined",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.eot",
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff",
-                          "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.otf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsRound",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.eot",
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.woff",
-                          "qx/iconfont/MaterialIcons/materialiconsround-v100.otf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsSharp",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.eot",
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff",
-                          "qx/iconfont/MaterialIcons/materialiconssharp-v101.otf"
-                        ]
-                      },
-                      {
-                        "comparisonString": "e1feef39",
-                        "defaultSize": 32,
-                        "name": "MaterialIconsDuoTone",
-                        "resources": [
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.eot",
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff2",
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff",
-                          "qx/iconfont/MaterialIcons/materialiconstwotone-v104.otf"
-                        ]
-                      }
-                    ]
-                  },
-                  "qx_versions": "^7.0.0",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2022-10-27T09:45:06Z",
-              "title": "v7.3.0",
-              "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v7.3.0.zip"
-            },
             "v7.3.1": {
               "comment": "fix installation",
               "id": 81350127,
@@ -19027,6 +18834,324 @@
               "published_at": "2026-03-03T20:07:28Z",
               "title": "v8.0.0-beta.3",
               "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v8.0.0-beta.3.zip"
+            },
+            "v8.0.0-beta.4": {
+              "comment": "## v8 compiler update\r\n\r\n### Changes\r\n\r\nThe compiler has received an overhaul, which includes the following changes:\r\n\r\n- Made compiler multithreaded to improve performance. This adds the `nJobs` or `j` flag into the Qooxdoo CLI, which controls the number of threads used, just like in the GNU `make` command.\r\n\r\n- **Custom compiler:** It is now possible for the user to extend the default Qooxdoo compiler and implement custom behavior. This allows them to do things like add in a pre-compilation or source transformation stage for their source code before the code is passed down to the compiler, which adds the possiblity of supporting custom languages. The default Qooxdoo compiler would then compile the user-defined compiler, and then it would launch that compiler as a child process and then that would take over the compilation.\r\n\r\n- **Proxy classes removed** - In the compiler API, it was possible to add a `proxies` path to a target, which told the compiler to prefer classes from that directory over the main source tree. This was useful for cases where we have a class that is supposed to run on the server but we also wanted to 'mimic' objects of that class on the client. The client class definition would be slightly different from the server definition, for example the method bodies would simply be replaced by calls to the server which invoke the methods on the server. This was removed because it meant that the proxy generation had to be handled independently of the compiler, which meant the user had to write their own proxy generator app, with its own watcher etc. The introduction of the custom compiler means that the compiler takes care of most of these problems.\r\n\r\n- **Meta data** - Meta data, which is stored in `compiled/meta` by default is now always generated,\r\n  whereas previously it was only generated if TypeScript was enabled in the `qx compile` command.\r\n\r\n## Breaking changes\r\n\r\n- `qx.tool.compiler.cli.api.AbstractApi#require` (used by a library's `compile.js`) now\r\n  resolves modules with the standard Node resolution from the project directory, so hoisted\r\n  packages and npm workspaces are found. Modules the project does not provide are installed\r\n  into a separate npm project in `qx_packages/.npm` instead of the project itself, so the\r\n  project's `package.json`, lockfile and `node_modules` are no longer changed.\r\n  `AbstractApi#loadNpmModule` has been removed.\r\n\r\n- The environment setting `qx.io.jsonrpc.forwardTransportPromiseRejectionToRequest` has been removed,\r\n  as announced for 8.0. `qx.io.jsonrpc.Client#send()` now always resolves, and a transport error\r\n  rejects the requests of the failed message instead; setting it to `false` in `compile.json` no\r\n  longer brings back the v7 behaviour.\r\n- The protected method `_throwTransportException()` of `qx.io.jsonrpc.Client` has been removed,\r\n  as announced in its documentation. Nothing in the client called it any more, so a subclass which\r\n  overrode it to see transport errors should listen to the client's `error` event instead.\r\n- Subclasses now inherit static methods and properties from their superclass via\r\n  the constructor prototype chain, matching native JavaScript `class extends`\r\n  semantics: reading `Sub.STATIC` resolves to the superclass value, assigning\r\n  `Sub.STATIC = ...` shadows it on the subclass, and mutations stay isolated.\r\n  Previously statics were strictly per-class and not visible on subclasses.\r\n- A table now disposes its row renderer (`dataRowRenderer`) when you replace it\r\n  with another one, not only when the table itself is disposed. A renderer that\r\n  was replaced cannot be set again later, and one renderer cannot be shared\r\n  between tables: give each table its own new renderer. (#10884)\r\n- A `Date` in the params of a JSON-RPC request is now sent as an ISO 8601 string such as\r\n  `\"2024-01-02T03:04:05.678Z\"`, where it used to be sent as `Date#toString()`\r\n  (`\"Tue Jan 02 2024 03:04:05 GMT+0000 (…)\"`, without milliseconds). A server which parsed\r\n  the old format has to accept the ISO format. (#10900)\r\n\r\n- The virtual UI framework has been deprecated and moved into the [deprecated.qx.ui.list](https://github.com/qooxdoo/deprecated.qx.ui.list) repo;\r\n  this mainly affects the `qx.ui.list.*`, `qx.ui.virtual.*`, `qx.ui.treevirtual.*` classes but there are a few more as well.\r\n\r\n## Fixes\r\n- `qx compile --watch` did not pick up a new class when the file that uses it was saved\r\n  before the new class file: it kept warning `Unresolved use of symbol` for the new class\r\n  and left it out of the application until the compiler was restarted.\r\n- `qx compile --watch` printed `All applications ready.` while it was still writing the\r\n  application, when a second change that needs no compile came in during a rebuild. It\r\n  now prints the message only once the rebuild has finished.\r\n- `qx compile -u` rewrote the `#:` line of a message used in several classes on every\r\n  compile, naming only one of those classes and a different one each time, and fresh\r\n  builds could write new messages in a different order. The `.po` files now stay unchanged\r\n  when no message changed, and the `#:` line lists every class that uses the message.\r\n- `qx compile -u` dropped the translator hint (`#.` line) from a `trc()` message when\r\n  another class used the same text with plain `tr()`, and with different hints in several\r\n  classes the hint of the last class won. The `.po` file now keeps the hint of the first\r\n  class, in class name order.\r\n- When `qx compile -u` could not write a `.po` file, for example because it was read-only,\r\n  the build showed `Unhandled promise rejection: Error: EACCES` and still reported\r\n  `All applications ready`. The error now stops the build like any other write error.\r\n- `qx compile -u` marked the header of every `.po` file (the entry with `msgid \"\"`) with\r\n  `#. NO LONGER USED`, and deleted a header that had no comments and an empty `msgstr`.\r\n  The header is now left alone, and the next `qx compile -u` removes a mark left by older versions.\r\n- `qx compile -u` kept only the last `# ` translator comment line of an entry and only the\r\n  last `#, ` flags line, so a `fuzzy` flag on its own line could disappear. It also dropped\r\n  `#| ` lines, and a `#| msgctxt` line became an invalid `msgctxt \"\"old ctx\"\"` line. All these\r\n  lines are now kept.\r\n- `qx compile -u` deleted obsolete entries (the `#~` lines that `msgmerge` keeps at the end of a\r\n  `.po` file) together with their comments, and wrote an invalid entry with only\r\n  `#. NO LONGER USED` and `msgstr \"\"` in their place. Obsolete entries are now kept unchanged at\r\n  the end of the file.\r\n- `qx.util.Serializer.toJson` wrote invalid JSON for a string with a control character other than\r\n  `\\b`, `\\t`, `\\n`, `\\f` and `\\r` (for example U+001C), and for an object key or a regular\r\n  expression containing `\"` or `\\`, so a strict JSON parser rejected the result. These characters\r\n  are now escaped.\r\n- `qx serve` with a qooxdoo that was not installed from npm, for example one built from a git\r\n  checkout, stopped at `>>> Building startpage...` with `ENOENT: no such file or directory, scandir\r\n  '.../qx/tool/website/qx/tool/website/src'`. (#10738)\r\n- A listener added with `addListenerOnce()` without a context could not be removed with\r\n  `removeListener()` without a context: the call returned `false` and the listener still fired\r\n  once. This also applies to listeners on a `qx.html.Element`.\r\n- One bad message from a JSON-RPC server, such as data that is not JSON or a response with an\r\n  unknown `id`, made `qx.io.jsonrpc.Client` reject every request still waiting for its answer, even\r\n  requests answered later in the same batch response. Now it fires the `error` event once and fails\r\n  only the request it belongs to: over HTTP the request it answers, over a WebSocket or postMessage\r\n  connection none, where it shows as an uncaught error in the browser console.\r\n- `pop()` on a `qx.data.Array` fired its `change` event with `start` and `end` one below the item it\r\n  removed: popping from `[\"a\", \"b\", \"c\"]` reported `start: 1` instead of `2`. The event now names\r\n  the index of the removed item.\r\n- `pop()` on an empty `qx.data.Array` fired `change` and `changeBubble` events that removed an\r\n  `undefined` item. It now fires nothing, as `shift()` already did.\r\n- `splice()` on a `qx.data.Array` with an amount larger than the items behind the start, such as\r\n  `splice(2, 100)` on five items, named its `changeBubble` event `2-101` instead of `2-4`. With a\r\n  start at the end, such as `splice(3, 5)` on three items, it fired `change` and `changeBubble`\r\n  although nothing was removed; it now fires neither.\r\n- `splice()` on a `qx.data.Array` without an amount, such as `splice(2)`, removed all items from\r\n  that position on but fired no `change` and no `changeBubble` event. Bindings to an index such\r\n  as `items[2]`, tree controllers and selections that listen to the array kept the removed items.\r\n  Both events are now fired.\r\n- `splice()` on a `qx.data.Array` with a negative start, such as `splice(-1, 1, \"y\")`, fired a\r\n  `change` event with `start: -1` and a `changeBubble` event named `-1`; a start beyond the end\r\n  was also passed on unchanged. An item inserted at such a start reported its own changes under\r\n  the wrong index, for example `list[10].name` instead of `list[1].name`. Both events now carry\r\n  the real position, as the native array `splice()` computes it.\r\n- When a theme change turned an icon alias from an image into a font icon, the\r\n  repaint stopped with `el.setValue is not a function` and the widgets restyled\r\n  after it kept the old look. In the other direction the font icon element\r\n  stayed in place and the image was drawn wrongly. (#10971)\r\n- A `require()` call with a literal argument that is not a string, such as `require(42)`, gave the\r\n  unrelated warning `Wrong class name or filename - expected to find at least 42 but only found [%2]`.\r\n  It now says `Only literal string arguments to require() are supported, found 42`.\r\n\r\n- Saving a table cell with `flushEditor()` while the edit goes on moved the\r\n  focus from the cell editor to the table. With `cellEditorBlurAction` set to\r\n  `save` this ended the edit and fired `dataEdited` a second time, with `cancel`\r\n  it closed the editor, and with `nothing` the editor stayed open without focus.\r\n\r\n- Pressing Enter in a table cell that is edited with a checkbox now ends the\r\n  edit and saves the value, as Enter does in every other table cell editor.\r\n  Before, Enter only toggled the checkbox and the edit stayed open. Space still\r\n  toggles the checkbox, and checkboxes outside tables are not affected.\r\n\r\n- With the Simple and Indigo themes, opening a date chooser or the popup of a\r\n  date field logged `Invalid value for property qx.ui.core.Widget.textColor:\r\n  datechooser-background`, and the calendar and other widgets shown at the same\r\n  time stayed unstyled. Both themes show the date chooser as before again;\r\n  IndigoDark keeps its readable week day header and week numbers.\r\n\r\n- Disposing a table model right after `destroy()` of its table could throw\r\n  `TypeError: Cannot read properties of null (reading '0')` a moment later\r\n  (Firefox: `can't access property 0, ... is null`). The table now ignores the\r\n  late column update when its model is already disposed.\r\n\r\n- Unit tests that return a promise, such as `async` test methods compiled for\r\n  older browsers, were reported as passed at once: a failed assertion after an\r\n  `await` or a rejected promise did not show up. The test runner now waits for\r\n  the promise of a test, `setUp` and `tearDown` (at most as long as `wait()`),\r\n  and reports a rejection or a timeout as a failed test.\r\n\r\n- After a test's `wait()` had timed out, a late `resume()` was reported as a\r\n  second failure, \"resume() called before wait()\", and a late\r\n  `resumeHandler()` could end the next test early. Such late calls are now\r\n  ignored with a warning.\r\n\r\n- `qx serve` and `qx test` ignored `serve.listenPort` in `compile.json` and\r\n  always reported `Web server started, please browse to http://localhost:8080`.\r\n  They now listen on that port. `--listen-port` (`-p`) on the command line still\r\n  takes precedence, and 8080 stays the default when neither is set.\r\n\r\n- When `qx compile` could not write an application because it found no library for the\r\n  application class, `--feedback` showed this as `Warning: Cannot find the application library\r\n  for myapp`. It is now shown as `ERROR: Cannot find library required to create application for myapp`;\r\n  without `--feedback` only the wording changes.\r\n\r\n- After the warning `Cannot find font with name NoSuchFont` (an unknown name in `@usefont`),\r\n  `qx compile` also left out every font from `provides.fonts` that came after the unknown one,\r\n  so the application started without them. Now only the unknown font is skipped.\r\n\r\n- The compiler showed no messages from the qooxdoo logger, so errors such as\r\n  `Unhandled promise rejection: ...` went unseen. They are printed again, in color unless `--colorize=false` is given.\r\n\r\n- `polyfill.js` in the source target referred to `minified.js.map`, a file the compiler never wrote.\r\n  Browser developer tools could not load it, and `--coverage` runs of the test runner reported\r\n  `An error occurred while trying to read the map file at minified.js.map`. The source target now writes\r\n  `polyfill.js.map` next to it, so developer tools show the original core-js code.\r\n\r\n- With `qx test --coverage` (qxl.testtapper 4.1.6 or later), coverage reports listed a file\r\n  `compiled/source/<app>/core-js-bundle/index.js` that does not exist, and its 29,000 core-js statements\r\n  lowered the totals. `polyfill.js.map` now names the real core-js file in `node_modules`, which nyc\r\n  leaves out of its reports by default.\r\n\r\n- When a `runTests` listener or `beforeTests()` in compile.js failed while `qx test` ran its web\r\n  server, `qx test` printed `Running unit tests` and then kept running without showing the error. It now prints `Error while running tests: ...` and exits with an error.\r\n\r\n- A failing `afterStart` listener in compile.js went unreported: `qx test` exited with 0 and `qx serve`\r\n  showed nothing. `qx test` now prints `Error while running tests: ...` and exits with an error; `qx serve`\r\n  prints `Error in an afterStart listener: ...` and keeps serving.\r\n\r\n- `qx test` exited as soon as its tests had finished, even when another `afterStart` listener in\r\n  compile.js was still running, so an error of that listener never showed up. `qx test` now waits for all\r\n  `afterStart` listeners before it exits.\r\n\r\n- In the build target, browser developer tools placed code at the start of a source line, such as\r\n  `qx.Class.define` at the top of a class file, one column too far to the right. Source maps now keep\r\n  the first column of a line.\r\n\r\n- JSON-RPC requests are now serialized with `JSON.stringify`, so a request body which used\r\n  to be invalid JSON is now valid: strings containing control characters and object keys\r\n  containing `\"` or `\\` are escaped, and `NaN` and `Infinity` are sent as `null` rather than\r\n  as bare tokens a server cannot parse. Other payloads are sent exactly as before. (#10900)\r\n- A transport failure of a `qx.io.jsonrpc.Client` with\r\n  `qx.io.jsonrpc.forwardTransportPromiseRejectionToRequest` on used to reject every request the\r\n  client still had in flight rather than those of the message which failed, and the next failure\r\n  then never settled its own request at all. A failure now rejects the requests of the failed\r\n  message, each of them exactly once. (#10890)\r\n- `qx.io.jsonrpc.Client` no longer keeps itself alive through its transport: the \"message\"\r\n  listener it registers there is removed when the client is disposed, so a client created per\r\n  request is collected instead of leaking for the life of the page. Disposing a client now also\r\n  rejects the requests it still has in flight with `qx.io.exception.Cancel`, whose callers used\r\n  to await a response which could no longer be delivered, and a request which failed at the\r\n  transport is released from the pending map, so a late response to it is reported as a\r\n  `DUPLICATE_ID` transport error rather than resolving it. (#10889)\r\n- `reset` on a themeable or inheritable property with an `init` value kept the init value as\r\n  user value, so the theme value and the value inherited from the parent no longer applied:\r\n  after `resetSource()` an image ignored the `source` of its appearance, and a toolbar part\r\n  ignored the toolbar's `showFeatures`. As in qooxdoo 7, `reset` now removes the user value.\r\n",
+              "id": 496586126,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "alexander DOT steitz AT 1und1 DOT de",
+                        "name": "Alexander Steitz (asteitz)"
+                      },
+                      {
+                        "email": "christopher DOT zuendorf AT 1und1 DOT de",
+                        "name": "Christopher Zündorf (czuendorf)"
+                      },
+                      {
+                        "email": "daniel DOT wagner AT 1und1 DOT de",
+                        "name": "Daniel Wagner (danielwagner)"
+                      },
+                      {
+                        "email": "derrell DOT lipman AT unwireduniverse DOT com",
+                        "name": "Derrell Lipman (derrell)"
+                      },
+                      {
+                        "email": "andreas DOT ecker AT 1und1 DOT de",
+                        "name": "Andreas Ecker (ecker)"
+                      },
+                      {
+                        "email": "christian DOT hagendorn AT 1und1 DOT de",
+                        "name": "Christian Hagendorn (Hagendorn)"
+                      },
+                      {
+                        "email": "Mustafa DOT Sak AT 1und1 DOT de",
+                        "name": "Mustafa Sak (msak)"
+                      },
+                      {
+                        "email": "thron7 AT users DOT sourceforge DOT net",
+                        "name": "Thomas Herchenröder (thron7)"
+                      },
+                      {
+                        "email": "tino DOT butz AT 1und1 DOT de",
+                        "name": "Tino Butz (tjbutz)"
+                      },
+                      {
+                        "email": "tristan DOT koch AT 1und1 DOT de",
+                        "name": "Tristan Koch (trkoch)"
+                      },
+                      {
+                        "email": "martin DOT wittemann AT 1und1 DOT de",
+                        "name": "Martin Wittemann (wittemann)"
+                      },
+                      {
+                        "email": "john.spackman@zenesis.com",
+                        "name": "John Spackman (johnspackman)"
+                      },
+                      {
+                        "email": "info@bibliograph.org",
+                        "name": "Christian Boulanger (cboulanger)"
+                      },
+                      {
+                        "email": "Henner.Kollmann.gmx.de",
+                        "name": "Henner Kollmann (hkollmann)"
+                      },
+                      {
+                        "email": "tobi@oetiker.ch",
+                        "name": "Tobias Oetiker (oetiker)"
+                      },
+                      {
+                        "email": "dietrich.streifert@visionet.de",
+                        "name": "Dietrich Streifert (level420)"
+                      }
+                    ],
+                    "description": "This library contains the qooxdoo Javascript framework classes for website, mobile, desktop and server.",
+                    "homepage": "http://qooxdoo.org",
+                    "keywords": [
+                      "qooxdoo",
+                      "framework",
+                      "widget",
+                      "cross-browser",
+                      "ajax"
+                    ],
+                    "license": "MIT",
+                    "name": "qooxdoo framework",
+                    "sourceViewUri": "https://github.com/qooxdoo/qooxdoo/blob/%{qxGitBranch}/framework/source/class/%{classFilePath}#L%{lineNumber}",
+                    "summary": "The qooxdoo framework library",
+                    "version": "8.0.0-beta.4"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "environmentChecks": {
+                      "browser.*": "qx.bom.client.Browser",
+                      "client.idle": "qx.bom.client.Idle",
+                      "css.*": "qx.bom.client.Css",
+                      "css.animation": "qx.bom.client.CssAnimation",
+                      "css.animation.requestframe": "qx.bom.client.CssAnimation",
+                      "css.transform": "qx.bom.client.CssTransform",
+                      "css.transform.3d": "qx.bom.client.CssTransform",
+                      "css.transition": "qx.bom.client.CssTransition",
+                      "device.*": "qx.bom.client.Device",
+                      "ecmascript.*": "qx.bom.client.EcmaScript",
+                      "engine.*": "qx.bom.client.Engine",
+                      "event.*": "qx.bom.client.Event",
+                      "html.*": "qx.bom.client.Html",
+                      "html.stylesheet.*": "qx.bom.client.Stylesheet",
+                      "io.*": "qx.bom.client.Transport",
+                      "locale": "qx.bom.client.Locale",
+                      "locale.*": "qx.bom.client.Locale",
+                      "os.*": "qx.bom.client.OperatingSystem",
+                      "os.scrollBarOverlayed": "qx.bom.client.Scroll",
+                      "phonegap*": "qx.bom.client.PhoneGap",
+                      "plugin.*": "qx.bom.client.Plugin",
+                      "plugin.pdfjs": "qx.bom.client.Pdfjs",
+                      "qx.debug.io": "qx.bom.request.Script",
+                      "qx.globalErrorHandling": "qx.event.GlobalError",
+                      "qx.mobile.nativescroll": "qx.bom.client.Scroll",
+                      "qx.promise.*": "qx.Promise",
+                      "runtime.name": "qx.bom.client.Runtime",
+                      "xml.*": "qx.bom.client.Xml"
+                    },
+                    "fonts": {
+                      "JosefinSlab": {
+                        "fontFaces": [
+                          {
+                            "paths": [
+                              "qx/decoration/Indigo/font/JosefinSlab-SemiBold.woff",
+                              "qx/decoration/Indigo/font/JosefinSlab-SemiBold.ttf"
+                            ]
+                          }
+                        ]
+                      },
+                      "MaterialIcons": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialicons-v126.eot",
+                              "qx/iconfont/MaterialIcons/materialicons-v126.woff2",
+                              "qx/iconfont/MaterialIcons/materialicons-v126.woff",
+                              "qx/iconfont/MaterialIcons/materialicons-v126.ttf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialicons.json"
+                      },
+                      "MaterialIconsOutlined": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Outlined"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Outlined",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.eot",
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.woff",
+                              "qx/iconfont/MaterialIcons/materialiconsoutlined-v101.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconsoutlined.json"
+                      },
+                      "MaterialIconsRound": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Round"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Round"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Round",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.eot",
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.woff",
+                              "qx/iconfont/MaterialIcons/materialiconsround-v100.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconsround.json"
+                      },
+                      "MaterialIconsSharp": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Sharp"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Sharp"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Sharp",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.eot",
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.woff",
+                              "qx/iconfont/MaterialIcons/materialiconssharp-v101.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconssharp.json"
+                      },
+                      "MaterialIconsTwoTone": {
+                        "comparisonString": "e1feef39",
+                        "css": [
+                          "https://fonts.googleapis.com/icon?family=Material+Icons+Two+Tone"
+                        ],
+                        "defaultSize": 32,
+                        "family": [
+                          "Material Icons Two Tone"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Material Icons Two Tone",
+                            "paths": [
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.eot",
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff2",
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.woff",
+                              "qx/iconfont/MaterialIcons/materialiconstwotone-v104.otf"
+                            ]
+                          }
+                        ],
+                        "glyphs": "qx/iconfont/MaterialIcons/materialiconstwotone.json"
+                      },
+                      "Roboto": {
+                        "css": [
+                          "https://fonts.cdnfonts.com/css/roboto"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Roboto",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.eot",
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.woff2",
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.woff",
+                              "qx/font/Roboto/roboto-v18-latin_latin-ext-regular.ttf"
+                            ]
+                          }
+                        ]
+                      },
+                      "Roboto Mono": {
+                        "css": [
+                          "https://fonts.cdnfonts.com/css/roboto-mono"
+                        ],
+                        "fontFaces": [
+                          {
+                            "fontFamily": "Roboto Mono",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.eot",
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.woff2",
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.woff",
+                              "qx/font/Roboto/roboto-mono-v6-latin_latin-ext-regular.ttf"
+                            ]
+                          }
+                        ]
+                      },
+                      "qx.theme.classic.defaultFont": {
+                        "family": [
+                          "Lucida Grande",
+                          "Tahoma",
+                          "Verdana",
+                          "Bitstream Vera Sans",
+                          "Liberation Sans"
+                        ]
+                      },
+                      "qx.theme.indigo.defaultFont": {
+                        "family": [
+                          "Lucida Grande",
+                          "DejaVu Sans",
+                          "Verdana",
+                          "sans-serif"
+                        ]
+                      },
+                      "qx.theme.monospace": {
+                        "family": [
+                          "DejaVu Sans Mono",
+                          "Courier New",
+                          "monospace"
+                        ]
+                      }
+                    },
+                    "namespace": "qx",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.9.0 || ^8.0.0-beta",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.9.0 || ^8.0.0-beta"
+                  }
+                }
+              ],
+              "prerelease": true,
+              "published_at": "2026-12-24T20:36:52Z",
+              "title": "v8.0.0-beta.4",
+              "zip_url": "https://github.com/qooxdoo/qooxdoo/archive/v8.0.0-beta.4.zip"
             }
           },
           "list": [
@@ -19034,7 +19159,6 @@
             "v7.0.0-beta.8",
             "v7.0.0-beta.9",
             "v7.2.0",
-            "v7.3.0",
             "v7.3.1",
             "v7.3.2",
             "v7.3.3",
@@ -19059,7 +19183,8 @@
             "v7.9.4",
             "v8.0.0-beta.1",
             "v8.0.0-beta.2",
-            "v8.0.0-beta.3"
+            "v8.0.0-beta.3",
+            "v8.0.0-beta.4"
           ]
         },
         "url": "https://api.github.com/repos/qooxdoo/qooxdoo"
