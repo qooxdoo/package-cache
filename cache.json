@@ -2396,6 +2396,680 @@
         },
         "url": "https://api.github.com/repos/ITISFoundation/qx-osparc-theme"
       },
+      "Ville-Software/ville.Clean": {
+        "description": "A theme for the Qooxdoo JavaScript Framework",
+        "releases": {
+          "data": {
+            "v1.0.2": {
+              "comment": "pushing first release to github",
+              "id": 36791925,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "chris.eskew@sqville.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI desined to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "http://github.com/sqville/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "1.0.2"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc",
+                        "widgetbrowser.pages.Extras"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^6.0.0-beta",
+                  "requires": {
+                    "@qooxdoo/compiler": "^1.0.0-beta",
+                    "@qooxdoo/framework": "^6.0.0-beta",
+                    "qooxdoo/qxl.formdemo": "^1.0.0-beta.0",
+                    "qooxdoo/qxl.versionlabel": "^1.0.0-beta.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2021-01-22T22:09:11Z",
+              "title": "v1.0.2",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v1.0.2.zip"
+            },
+            "v1.0.3": {
+              "comment": "Including the widgetbrowser",
+              "id": 36812553,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "chris.eskew@sqville.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "http://github.com/sqville/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "1.0.3"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc",
+                        "widgetbrowser.pages.Extras"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^6.0.0-beta",
+                  "requires": {
+                    "@qooxdoo/compiler": "^1.0.0-beta",
+                    "@qooxdoo/framework": "^6.0.0-beta",
+                    "qooxdoo/qxl.formdemo": "^1.0.0-beta.0",
+                    "qooxdoo/qxl.versionlabel": "^1.0.0-beta.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2021-01-23T22:32:11Z",
+              "title": "v1.0.3",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v1.0.3.zip"
+            },
+            "v1.0.4": {
+              "comment": "Updated and tested to be compatible with compiler 1.0.0 and qx 6.0.0",
+              "id": 37876789,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "chris.eskew@sqville.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "http://github.com/sqville/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "1.0.3"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc",
+                        "widgetbrowser.pages.Extras"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^6.0.0",
+                  "requires": {
+                    "@qooxdoo/compiler": "^1.0.0",
+                    "@qooxdoo/framework": "^6.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2021-02-10T17:49:45Z",
+              "title": "v1.0.4",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v1.0.4.zip"
+            },
+            "v1.0.5": {
+              "comment": "Changes include:\r\n\r\n- MenuButton appearance fix. Removed reference to a focused decorator that did not exists\r\n- Compiled with 7.6.1 qx compiler\r\n\r\n**Full Changelog**: https://github.com/sqville/ville.Clean/compare/v1.0.4...v1.0.5",
+              "id": 121143957,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "http://github.com/sqville/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "1.0.5"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc",
+                        "widgetbrowser.pages.Extras"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.4.2",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.4.2",
+                    "qooxdoo/qxl.formdemo": "^1.0.2",
+                    "qooxdoo/qxl.versionlabel": "^1.0.3"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2023-09-14T13:43:31Z",
+              "title": "v1.0.5",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v1.0.5.zip"
+            },
+            "v2.0.0": {
+              "comment": "**Full Changelog**: https://github.com/sqville/ville.Clean/compare/v1.0.5...v2.0.0",
+              "id": 123257558,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "http://github.com/sqville/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "2.0.0"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "ville.theme.CleanDark",
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "fonts": {
+                      "LatoWeb": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWeb",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Regular.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Regular.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Regular.woff"
+                            ]
+                          }
+                        ]
+                      },
+                      "LatoWebBlack": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWebBlack",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Black.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Black.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Black.woff"
+                            ]
+                          }
+                        ]
+                      },
+                      "LatoWebBold": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWebBold",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Bold.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Bold.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Bold.woff"
+                            ]
+                          }
+                        ]
+                      },
+                      "LatoWebSemibold": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWebSemibold",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Semibold.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Semibold.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Semibold.woff"
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.6.1",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.6.1",
+                    "qooxdoo/qxl.formdemo": "^2.0.0",
+                    "qooxdoo/qxl.versionlabel": "^2.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2023-10-01T17:50:01Z",
+              "title": "v2.0.0",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v2.0.0.zip"
+            },
+            "v3.0.0": {
+              "comment": "Release v3.0.0\r\n\r\n- Requires qx framework 7.8.0\r\n- Removed all references to external image files (exception: legacy TreeVirtual)\r\n- New widget mixins, loaded by the theme itself, to enable dynamic theming features\r\n   - MBackgroundImageInline: Include dataUrl images (svg+xml only)\r\n   - MButton: Gives button widget access to icon's decorator property\r\n   - MHeaderCell: Gives table header cell access to sort icon's decorator property\r\n   - MImage: Adds backgroundColor and clipPath properties to image widgets\r\n   - MTreeItem: Gives tree item access to icon's decorator property",
+              "id": 205071728,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "http://github.com/sqville/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "3.0.0"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "ville.theme.CleanDark",
+                        "qx.theme.Simple",
+                        "ville.theme.clean.Image",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "fonts": {
+                      "LatoWeb": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWeb",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Regular.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Regular.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Regular.woff"
+                            ]
+                          }
+                        ]
+                      },
+                      "LatoWebBlack": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWebBlack",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Black.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Black.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Black.woff"
+                            ]
+                          }
+                        ]
+                      },
+                      "LatoWebBold": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWebBold",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Bold.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Bold.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Bold.woff"
+                            ]
+                          }
+                        ]
+                      },
+                      "LatoWebSemibold": {
+                        "fontFaces": [
+                          {
+                            "fontFamily": "LatoWebSemibold",
+                            "fontStyle": "normal",
+                            "fontWeight": "normal",
+                            "paths": [
+                              "ville/theme/clean/font/Lato/Lato-Semibold.ttf",
+                              "ville/theme/clean/font/Lato/Lato-Semibold.woff2",
+                              "ville/theme/clean/font/Lato/Lato-Semibold.woff"
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.8.0",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.8.0",
+                    "qooxdoo/qxl.formdemo": "^2.0.0",
+                    "qooxdoo/qxl.versionlabel": "^2.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2025-03-11T16:15:38Z",
+              "title": "v3.0.0",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v3.0.0.zip"
+            }
+          },
+          "list": [
+            "v1.0.2",
+            "v1.0.3",
+            "v1.0.4",
+            "v1.0.5",
+            "v2.0.0",
+            "v3.0.0"
+          ]
+        },
+        "url": "https://api.github.com/repos/Ville-Software/ville.Clean"
+      },
+      "Ville-Software/ville.Fluent": {
+        "description": "Theme for the Qooxdoo JavaScript Framework ",
+        "releases": {
+          "data": {
+            "v1.0.0": {
+              "comment": "First release of the ville.Fluent theme",
+              "id": 148119430,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Microsofts Fluent UI",
+                    "homepage": "http://github.com/sqville/ville.Fluent",
+                    "license": "MIT",
+                    "name": "ville.Fluent",
+                    "summary": "a theme for Qooxdoo desktop applications inspired by Microsofts Fluent UI",
+                    "version": "1.0.0"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "qxl.widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "ville.theme.FluentDark",
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "qxl.widgetbrowser.pages.Tree",
+                        "qxl.widgetbrowser.pages.List",
+                        "qxl.widgetbrowser.pages.Table",
+                        "qxl.widgetbrowser.pages.Form",
+                        "qxl.widgetbrowser.pages.ToolBar",
+                        "qxl.widgetbrowser.pages.Window",
+                        "qxl.widgetbrowser.pages.Tab",
+                        "qxl.widgetbrowser.pages.Control",
+                        "qxl.widgetbrowser.pages.Embed",
+                        "qxl.widgetbrowser.pages.EmbedFrame",
+                        "qxl.widgetbrowser.pages.Basic",
+                        "qxl.widgetbrowser.pages.Misc"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Fluent",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Fluent",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.6.1",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.6.1",
+                    "qooxdoo/qxl.formdemo": "^2.0.0",
+                    "qooxdoo/qxl.versionlabel": "^2.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2024-03-24T21:19:55Z",
+              "title": "v1.0.0",
+              "zip_url": "https://github.com/Ville-Software/ville.Fluent/archive/v1.0.0.zip"
+            },
+            "v1.1.0": {
+              "comment": "- Addressed logged bugs\r\n- Included ville.theme.MImage and ville.theme.MEmbed using the boot function in the theme's Appearance.js file to add markup based (SVG and HTML) images to the qx.ui.basic.Image widget. And to give the qx.ui.basic.Atom widget the ability to modify it's image using the appearance theme. ",
+              "id": 151844064,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Microsofts Fluent UI",
+                    "homepage": "http://github.com/sqville/ville.Fluent",
+                    "license": "MIT",
+                    "name": "ville.Fluent",
+                    "summary": "a theme for Qooxdoo desktop applications inspired by Microsofts Fluent UI",
+                    "version": "1.0.0"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "qxl.widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "ville.theme.FluentDark",
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "qxl.widgetbrowser.pages.Tree",
+                        "qxl.widgetbrowser.pages.List",
+                        "qxl.widgetbrowser.pages.Table",
+                        "qxl.widgetbrowser.pages.Form",
+                        "qxl.widgetbrowser.pages.ToolBar",
+                        "qxl.widgetbrowser.pages.Window",
+                        "qxl.widgetbrowser.pages.Tab",
+                        "qxl.widgetbrowser.pages.Control",
+                        "qxl.widgetbrowser.pages.Embed",
+                        "qxl.widgetbrowser.pages.EmbedFrame",
+                        "qxl.widgetbrowser.pages.Basic",
+                        "qxl.widgetbrowser.pages.Misc"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Fluent",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Fluent",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.6.1",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.6.1",
+                    "qooxdoo/qxl.formdemo": "^2.0.0",
+                    "qooxdoo/qxl.versionlabel": "^2.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2024-04-19T00:25:46Z",
+              "title": "v1.1.0",
+              "zip_url": "https://github.com/Ville-Software/ville.Fluent/archive/v1.1.0.zip"
+            }
+          },
+          "list": [
+            "v1.0.0",
+            "v1.1.0"
+          ]
+        },
+        "url": "https://api.github.com/repos/Ville-Software/ville.Fluent"
+      },
       "ZenesisUK/zx.ui.accordion": {
         "description": "Accordion component set for Qooxdoo",
         "releases": {
@@ -34307,536 +34981,6 @@
         },
         "url": "https://api.github.com/repos/sqville/sqv-qxthemes"
       },
-      "sqville/ville.Clean": {
-        "description": "A theme for the Qooxdoo JavaScript Framework",
-        "releases": {
-          "data": {
-            "v1.0.2": {
-              "comment": "pushing first release to github",
-              "id": 36791925,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "chris.eskew@sqville.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Semantic UI desined to include more space (whitespace) and to be out of the way as much as possible",
-                    "homepage": "http://github.com/sqville/ville.Clean",
-                    "license": "MIT",
-                    "name": "ville.Clean",
-                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
-                    "version": "1.0.2"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "widgetbrowser.pages.Tree",
-                        "widgetbrowser.pages.List",
-                        "widgetbrowser.pages.Table",
-                        "widgetbrowser.pages.Form",
-                        "widgetbrowser.pages.ToolBar",
-                        "widgetbrowser.pages.Window",
-                        "widgetbrowser.pages.Tab",
-                        "widgetbrowser.pages.Control",
-                        "widgetbrowser.pages.Embed",
-                        "widgetbrowser.pages.EmbedFrame",
-                        "widgetbrowser.pages.Basic",
-                        "widgetbrowser.pages.Misc",
-                        "widgetbrowser.pages.Extras"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Clean",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.theme.Clean",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "qooxdoo/qxl.formdemo": "^1.0.0-beta.0",
-                    "qooxdoo/qxl.versionlabel": "^1.0.0-beta.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2021-01-22T22:09:11Z",
-              "title": "v1.0.2",
-              "zip_url": "https://github.com/sqville/ville.Clean/archive/v1.0.2.zip"
-            },
-            "v1.0.3": {
-              "comment": "Including the widgetbrowser",
-              "id": 36812553,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "chris.eskew@sqville.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
-                    "homepage": "http://github.com/sqville/ville.Clean",
-                    "license": "MIT",
-                    "name": "ville.Clean",
-                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
-                    "version": "1.0.3"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "widgetbrowser.pages.Tree",
-                        "widgetbrowser.pages.List",
-                        "widgetbrowser.pages.Table",
-                        "widgetbrowser.pages.Form",
-                        "widgetbrowser.pages.ToolBar",
-                        "widgetbrowser.pages.Window",
-                        "widgetbrowser.pages.Tab",
-                        "widgetbrowser.pages.Control",
-                        "widgetbrowser.pages.Embed",
-                        "widgetbrowser.pages.EmbedFrame",
-                        "widgetbrowser.pages.Basic",
-                        "widgetbrowser.pages.Misc",
-                        "widgetbrowser.pages.Extras"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Clean",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.theme.Clean",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "qooxdoo/qxl.formdemo": "^1.0.0-beta.0",
-                    "qooxdoo/qxl.versionlabel": "^1.0.0-beta.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2021-01-23T22:32:11Z",
-              "title": "v1.0.3",
-              "zip_url": "https://github.com/sqville/ville.Clean/archive/v1.0.3.zip"
-            },
-            "v1.0.4": {
-              "comment": "Updated and tested to be compatible with compiler 1.0.0 and qx 6.0.0",
-              "id": 37876789,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "chris.eskew@sqville.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
-                    "homepage": "http://github.com/sqville/ville.Clean",
-                    "license": "MIT",
-                    "name": "ville.Clean",
-                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
-                    "version": "1.0.3"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "widgetbrowser.pages.Tree",
-                        "widgetbrowser.pages.List",
-                        "widgetbrowser.pages.Table",
-                        "widgetbrowser.pages.Form",
-                        "widgetbrowser.pages.ToolBar",
-                        "widgetbrowser.pages.Window",
-                        "widgetbrowser.pages.Tab",
-                        "widgetbrowser.pages.Control",
-                        "widgetbrowser.pages.Embed",
-                        "widgetbrowser.pages.EmbedFrame",
-                        "widgetbrowser.pages.Basic",
-                        "widgetbrowser.pages.Misc",
-                        "widgetbrowser.pages.Extras"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Clean",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.theme.Clean",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^6.0.0",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0",
-                    "@qooxdoo/framework": "^6.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2021-02-10T17:49:45Z",
-              "title": "v1.0.4",
-              "zip_url": "https://github.com/sqville/ville.Clean/archive/v1.0.4.zip"
-            },
-            "v1.0.5": {
-              "comment": "Changes include:\r\n\r\n- MenuButton appearance fix. Removed reference to a focused decorator that did not exists\r\n- Compiled with 7.6.1 qx compiler\r\n\r\n**Full Changelog**: https://github.com/sqville/ville.Clean/compare/v1.0.4...v1.0.5",
-              "id": 121143957,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "sqville@gmail.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
-                    "homepage": "http://github.com/sqville/ville.Clean",
-                    "license": "MIT",
-                    "name": "ville.Clean",
-                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
-                    "version": "1.0.5"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "widgetbrowser.pages.Tree",
-                        "widgetbrowser.pages.List",
-                        "widgetbrowser.pages.Table",
-                        "widgetbrowser.pages.Form",
-                        "widgetbrowser.pages.ToolBar",
-                        "widgetbrowser.pages.Window",
-                        "widgetbrowser.pages.Tab",
-                        "widgetbrowser.pages.Control",
-                        "widgetbrowser.pages.Embed",
-                        "widgetbrowser.pages.EmbedFrame",
-                        "widgetbrowser.pages.Basic",
-                        "widgetbrowser.pages.Misc",
-                        "widgetbrowser.pages.Extras"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Clean",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.theme.Clean",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^7.4.2",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.4.2",
-                    "qooxdoo/qxl.formdemo": "^1.0.2",
-                    "qooxdoo/qxl.versionlabel": "^1.0.3"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2023-09-14T13:43:31Z",
-              "title": "v1.0.5",
-              "zip_url": "https://github.com/sqville/ville.Clean/archive/v1.0.5.zip"
-            },
-            "v2.0.0": {
-              "comment": "**Full Changelog**: https://github.com/sqville/ville.Clean/compare/v1.0.5...v2.0.0",
-              "id": 123257558,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "sqville@gmail.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
-                    "homepage": "http://github.com/sqville/ville.Clean",
-                    "license": "MIT",
-                    "name": "ville.Clean",
-                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
-                    "version": "2.0.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "ville.theme.CleanDark",
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "widgetbrowser.pages.Tree",
-                        "widgetbrowser.pages.List",
-                        "widgetbrowser.pages.Table",
-                        "widgetbrowser.pages.Form",
-                        "widgetbrowser.pages.ToolBar",
-                        "widgetbrowser.pages.Window",
-                        "widgetbrowser.pages.Tab",
-                        "widgetbrowser.pages.Control",
-                        "widgetbrowser.pages.Embed",
-                        "widgetbrowser.pages.EmbedFrame",
-                        "widgetbrowser.pages.Basic",
-                        "widgetbrowser.pages.Misc"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Clean",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "fonts": {
-                      "LatoWeb": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWeb",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Regular.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Regular.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Regular.woff"
-                            ]
-                          }
-                        ]
-                      },
-                      "LatoWebBlack": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWebBlack",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Black.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Black.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Black.woff"
-                            ]
-                          }
-                        ]
-                      },
-                      "LatoWebBold": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWebBold",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Bold.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Bold.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Bold.woff"
-                            ]
-                          }
-                        ]
-                      },
-                      "LatoWebSemibold": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWebSemibold",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Semibold.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Semibold.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Semibold.woff"
-                            ]
-                          }
-                        ]
-                      }
-                    },
-                    "namespace": "ville.theme.Clean",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^7.6.1",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.6.1",
-                    "qooxdoo/qxl.formdemo": "^2.0.0",
-                    "qooxdoo/qxl.versionlabel": "^2.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2023-10-01T17:50:01Z",
-              "title": "v2.0.0",
-              "zip_url": "https://github.com/sqville/ville.Clean/archive/v2.0.0.zip"
-            },
-            "v3.0.0": {
-              "comment": "Release v3.0.0\r\n\r\n- Requires qx framework 7.8.0\r\n- Removed all references to external image files (exception: legacy TreeVirtual)\r\n- New widget mixins, loaded by the theme itself, to enable dynamic theming features\r\n   - MBackgroundImageInline: Include dataUrl images (svg+xml only)\r\n   - MButton: Gives button widget access to icon's decorator property\r\n   - MHeaderCell: Gives table header cell access to sort icon's decorator property\r\n   - MImage: Adds backgroundColor and clipPath properties to image widgets\r\n   - MTreeItem: Gives tree item access to icon's decorator property",
-              "id": 205071728,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "sqville@gmail.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
-                    "homepage": "http://github.com/sqville/ville.Clean",
-                    "license": "MIT",
-                    "name": "ville.Clean",
-                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
-                    "version": "3.0.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "ville.theme.CleanDark",
-                        "qx.theme.Simple",
-                        "ville.theme.clean.Image",
-                        "qx.theme.Classic",
-                        "widgetbrowser.pages.Tree",
-                        "widgetbrowser.pages.List",
-                        "widgetbrowser.pages.Table",
-                        "widgetbrowser.pages.Form",
-                        "widgetbrowser.pages.ToolBar",
-                        "widgetbrowser.pages.Window",
-                        "widgetbrowser.pages.Tab",
-                        "widgetbrowser.pages.Control",
-                        "widgetbrowser.pages.Embed",
-                        "widgetbrowser.pages.EmbedFrame",
-                        "widgetbrowser.pages.Basic",
-                        "widgetbrowser.pages.Misc"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Clean",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "fonts": {
-                      "LatoWeb": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWeb",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Regular.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Regular.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Regular.woff"
-                            ]
-                          }
-                        ]
-                      },
-                      "LatoWebBlack": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWebBlack",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Black.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Black.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Black.woff"
-                            ]
-                          }
-                        ]
-                      },
-                      "LatoWebBold": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWebBold",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Bold.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Bold.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Bold.woff"
-                            ]
-                          }
-                        ]
-                      },
-                      "LatoWebSemibold": {
-                        "fontFaces": [
-                          {
-                            "fontFamily": "LatoWebSemibold",
-                            "fontStyle": "normal",
-                            "fontWeight": "normal",
-                            "paths": [
-                              "ville/theme/clean/font/Lato/Lato-Semibold.ttf",
-                              "ville/theme/clean/font/Lato/Lato-Semibold.woff2",
-                              "ville/theme/clean/font/Lato/Lato-Semibold.woff"
-                            ]
-                          }
-                        ]
-                      }
-                    },
-                    "namespace": "ville.theme.Clean",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^7.8.0",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.8.0",
-                    "qooxdoo/qxl.formdemo": "^2.0.0",
-                    "qooxdoo/qxl.versionlabel": "^2.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2025-03-11T16:15:38Z",
-              "title": "v3.0.0",
-              "zip_url": "https://github.com/sqville/ville.Clean/archive/v3.0.0.zip"
-            }
-          },
-          "list": [
-            "v1.0.2",
-            "v1.0.3",
-            "v1.0.4",
-            "v1.0.5",
-            "v2.0.0",
-            "v3.0.0"
-          ]
-        },
-        "url": "https://api.github.com/repos/sqville/ville.Clean"
-      },
       "sqville/ville.Connect": {
         "description": "a Qooxdoo desktop control that connects widgets displayed on a canvas layout",
         "releases": {
@@ -35142,150 +35286,6 @@
           ]
         },
         "url": "https://api.github.com/repos/sqville/ville.Embed"
-      },
-      "sqville/ville.Fluent": {
-        "description": "Theme for the Qooxdoo JavaScript Framework ",
-        "releases": {
-          "data": {
-            "v1.0.0": {
-              "comment": "First release of the ville.Fluent theme",
-              "id": 148119430,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "sqville@gmail.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Microsofts Fluent UI",
-                    "homepage": "http://github.com/sqville/ville.Fluent",
-                    "license": "MIT",
-                    "name": "ville.Fluent",
-                    "summary": "a theme for Qooxdoo desktop applications inspired by Microsofts Fluent UI",
-                    "version": "1.0.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "qxl.widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "ville.theme.FluentDark",
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "qxl.widgetbrowser.pages.Tree",
-                        "qxl.widgetbrowser.pages.List",
-                        "qxl.widgetbrowser.pages.Table",
-                        "qxl.widgetbrowser.pages.Form",
-                        "qxl.widgetbrowser.pages.ToolBar",
-                        "qxl.widgetbrowser.pages.Window",
-                        "qxl.widgetbrowser.pages.Tab",
-                        "qxl.widgetbrowser.pages.Control",
-                        "qxl.widgetbrowser.pages.Embed",
-                        "qxl.widgetbrowser.pages.EmbedFrame",
-                        "qxl.widgetbrowser.pages.Basic",
-                        "qxl.widgetbrowser.pages.Misc"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Fluent",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.theme.Fluent",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^7.6.1",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.6.1",
-                    "qooxdoo/qxl.formdemo": "^2.0.0",
-                    "qooxdoo/qxl.versionlabel": "^2.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2024-03-24T21:19:55Z",
-              "title": "v1.0.0",
-              "zip_url": "https://github.com/sqville/ville.Fluent/archive/v1.0.0.zip"
-            },
-            "v1.1.0": {
-              "comment": "- Addressed logged bugs\r\n- Included ville.theme.MImage and ville.theme.MEmbed using the boot function in the theme's Appearance.js file to add markup based (SVG and HTML) images to the qx.ui.basic.Image widget. And to give the qx.ui.basic.Atom widget the ability to modify it's image using the appearance theme. ",
-              "id": 151844064,
-              "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "sqville@gmail.com",
-                        "name": "Chris Eskew"
-                      }
-                    ],
-                    "description": "A theme inspired by Microsofts Fluent UI",
-                    "homepage": "http://github.com/sqville/ville.Fluent",
-                    "license": "MIT",
-                    "name": "ville.Fluent",
-                    "summary": "a theme for Qooxdoo desktop applications inspired by Microsofts Fluent UI",
-                    "version": "1.0.0"
-                  },
-                  "path": "Manifest.json",
-                  "provides": {
-                    "application": {
-                      "class": "qxl.widgetbrowser.Application",
-                      "exclude": [
-                        "qx.theme.Modern"
-                      ],
-                      "include": [
-                        "ville.theme.FluentDark",
-                        "qx.theme.Simple",
-                        "qx.theme.Classic",
-                        "qxl.widgetbrowser.pages.Tree",
-                        "qxl.widgetbrowser.pages.List",
-                        "qxl.widgetbrowser.pages.Table",
-                        "qxl.widgetbrowser.pages.Form",
-                        "qxl.widgetbrowser.pages.ToolBar",
-                        "qxl.widgetbrowser.pages.Window",
-                        "qxl.widgetbrowser.pages.Tab",
-                        "qxl.widgetbrowser.pages.Control",
-                        "qxl.widgetbrowser.pages.Embed",
-                        "qxl.widgetbrowser.pages.EmbedFrame",
-                        "qxl.widgetbrowser.pages.Basic",
-                        "qxl.widgetbrowser.pages.Misc"
-                      ],
-                      "name": "widgetbrowser",
-                      "theme": "ville.theme.Fluent",
-                      "title": "WidgetBrowser"
-                    },
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "ville.theme.Fluent",
-                    "resource": "source/resource",
-                    "translation": "source/translation"
-                  },
-                  "qx_versions": "^7.6.1",
-                  "requires": {
-                    "@qooxdoo/framework": "^7.6.1",
-                    "qooxdoo/qxl.formdemo": "^2.0.0",
-                    "qooxdoo/qxl.versionlabel": "^2.0.0"
-                  }
-                }
-              ],
-              "prerelease": false,
-              "published_at": "2024-04-19T00:25:46Z",
-              "title": "v1.1.0",
-              "zip_url": "https://github.com/sqville/ville.Fluent/archive/v1.1.0.zip"
-            }
-          },
-          "list": [
-            "v1.0.0",
-            "v1.1.0"
-          ]
-        },
-        "url": "https://api.github.com/repos/sqville/ville.Fluent"
       },
       "sqville/ville.GroupBox": {
         "description": "A groupbox desktop control for the Qooxdoo JavaScript Framework",
@@ -35688,6 +35688,8 @@
       "ITISFoundation/qx-iconfont-fontawesome5",
       "ITISFoundation/qx-iconfont-material",
       "ITISFoundation/qx-osparc-theme",
+      "Ville-Software/ville.Clean",
+      "Ville-Software/ville.Fluent",
       "ZenesisUK/zx.ui.accordion",
       "ZenesisUK/zx.ui.theme.Avocado",
       "adrelino/qxex",
@@ -35756,11 +35758,9 @@
       "scro34/Bernstein",
       "sknick/qx-json-schema-ui",
       "sqville/sqv-qxthemes",
-      "sqville/ville.Clean",
       "sqville/ville.Connect",
       "sqville/ville.CssUtilityClasses",
       "sqville/ville.Embed",
-      "sqville/ville.Fluent",
       "sqville/ville.GroupBox",
       "sqville/ville.Upload",
       "sqville/ville.Wax",
