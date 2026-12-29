@@ -1,7 +1,7 @@
 {
   "compat": {
   },
-  "num_libraries": 592,
+  "num_libraries": 593,
   "repos": {
     "data": {
       "ITISFoundation/qx-iconfont-fontawesome5": {
@@ -24161,6 +24161,50 @@
               "published_at": "2025-10-23T20:19:20Z",
               "title": "v6.0.0",
               "zip_url": "https://github.com/qooxdoo/qxl.dialog/archive/v6.0.0.zip"
+            },
+            "v6.0.1": {
+              "comment": "fix esc handling",
+              "id": 502064643,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "info@bibliograph.org",
+                        "githubUser": "cboulanger",
+                        "name": "Christian Boulanger"
+                      },
+                      {
+                        "email": "derrell.lipman@unwireduniverse.com",
+                        "githubUser": "derrell",
+                        "name": "Derrell Lipman"
+                      }
+                    ],
+                    "description": "The dialog package provides many often-used widgets required in user interaction, such as alert, confirm, prompt, and others that simplify the web developer's daily work.",
+                    "homepage": "https://github.com/qooxdoo/qxl.dialog",
+                    "license": "LGPL/EPL",
+                    "name": "qxl.dialog",
+                    "summary": "Collection of dialog widgets",
+                    "version": "6.0.1"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "qxl.dialog",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^8.0.0-beta",
+                  "requires": {
+                    "@qooxdoo/framework": "^8.0.0-beta"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2026-12-29T08:12:36Z",
+              "title": "v6.0.1",
+              "zip_url": "https://github.com/qooxdoo/qxl.dialog/archive/v6.0.1.zip"
             }
           },
           "list": [
@@ -24176,7 +24220,8 @@
             "v3.2.0",
             "v5.0.0",
             "v5.1.0",
-            "v6.0.0"
+            "v6.0.0",
+            "v6.0.1"
           ]
         },
         "url": "https://api.github.com/repos/qooxdoo/qxl.dialog"
