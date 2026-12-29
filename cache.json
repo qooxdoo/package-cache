@@ -1,7 +1,7 @@
 {
   "compat": {
   },
-  "num_libraries": 590,
+  "num_libraries": 592,
   "repos": {
     "data": {
       "ITISFoundation/qx-iconfont-fontawesome5": {
@@ -2913,6 +2913,73 @@
               "published_at": "2025-03-11T16:15:38Z",
               "title": "v3.0.0",
               "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v3.0.0.zip"
+            },
+            "v4.0.0": {
+              "comment": "# ville.Clean v4.0.0 — Full Dark Theme Parity, System Typography & Qooxdoo v7.9 / v8 Readiness\r\n\r\n> Cumulative release notes from `v3.0.0` → `v4.0.0`\r\n\r\n## Highlights\r\n\r\n### Complete `ville.theme.CleanDark` Parity & Dark-Mode Polish\r\n- **100% color token parity (96 / 96 keys):** Upgraded `ville.theme.clean.ColorDark` to match every token defined in `ville.theme.clean.Color` using cohesive dark charcoal surfaces (`#161718`, `#222426`) and `ville.Clean`'s unified blue accent ramp (`#4da3ff` / `#6694E3` / `#2b6cb0`).\r\n- **Semantic decorators across Light & Dark:** Replaced 10 hardcoded colors (`white`, `#FFF`, `black`, `#999999`, `#dbb1b1`) in `Decoration.js` with semantic theme tokens (`background`, `background-pane`, `text`, `shadow`, `border-invalid`, `window-minimize-button-hovered`) so switching between `Clean` and `CleanDark` leaves no stray light surfaces or low-contrast icons.\r\n- **High-contrast Dark toggle states:** Refined checked/pressed states on `ToggleButton` and `toolbar-button` controls so active toggles are immediately clear in Dark mode.\r\n- Added the `border-invalid` semantic token to both `Color.js` and `ColorDark.js`.\r\n\r\n### Widget & Layout Fixes\r\n- **Seamless `ComboBox` & `VirtualComboBox` borders:** Updated `button-box-*-right-borderless` decorators (`width: [1, 1, 1, 0]` with `border-light` / `textfield-selected`) so the text field and dropdown button visually join into one continuous control.\r\n- **Restored native button & menubar styling:** Cleaned up `Button`, `ToggleButton`, and `menubar-button` appearances to restore `ville.Clean`'s neutral gray surfaces and balanced internal spacing.\r\n\r\n### Typography & Native Scrollbars\r\n- **Zero-download system UI font stack:** Removed bundled `LatoWeb*` `@font-face` declarations from `Manifest.json` and updated `ville.theme.clean.Font` to use a crisp native system UI stack (`-apple-system`, `BlinkMacSystemFont`, `Segoe UI`, `Roboto`, `Helvetica`, `Arial`, `sans-serif`), plus added a dedicated `monospace` font token (`ui-monospace`, `SFMono-Regular`, `Menlo`, `Consolas`, `monospace`).\r\n- Enabled `\"qx.nativeScrollBars\": true` in `compile.json`.\r\n\r\n### Qooxdoo v7.9 & v8 Readiness\r\n- Updated `@qooxdoo/framework` requirement in `Manifest.json` from `^7.8.0` to `^7.9.0`.\r\n- Enabled `\"qx.data.marshal.Json.breakOnNonPojos\": true` in `compile.json` to align with Qooxdoo v8's JSON marshalling behavior and remove console deprecation warnings.\r\n\r\n### Repository Transfer to `Ville-Software`\r\n- Transferred repository ownership from `sqville/ville.Clean` to **`Ville-Software/ville.Clean`** (GitHub maintains redirects from the previous URL).\r\n- Updated `Manifest.json` `homepage`, `readme.md` install instructions, and WidgetBrowser demo links.\r\n\r\n## Upgrade / Installation\r\n\r\n```sh\r\nqx package update\r\nqx package install Ville-Software/ville.Clean\r\n```\r\n\r\nIn your `compile.json`, select `\"theme\": \"ville.theme.Clean\"` (light) or `\"theme\": \"ville.theme.CleanDark\"` (dark).\r\n\r\n**Full Changelog:** https://github.com/Ville-Software/ville.Clean/compare/v3.0.0...v4.0.0",
+              "id": 501083920,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Semantic UI designed to include more space (whitespace) and to be out of the way as much as possible",
+                    "homepage": "https://github.com/Ville-Software/ville.Clean",
+                    "license": "MIT",
+                    "name": "ville.Clean",
+                    "summary": "a theme for qooxdoo desktop applications inspired by Semantic UI",
+                    "version": "4.0.0"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "ville.theme.CleanDark",
+                        "qx.theme.Simple",
+                        "ville.theme.clean.Image",
+                        "qx.theme.Classic",
+                        "widgetbrowser.pages.Tree",
+                        "widgetbrowser.pages.List",
+                        "widgetbrowser.pages.Table",
+                        "widgetbrowser.pages.Form",
+                        "widgetbrowser.pages.ToolBar",
+                        "widgetbrowser.pages.Window",
+                        "widgetbrowser.pages.Tab",
+                        "widgetbrowser.pages.Control",
+                        "widgetbrowser.pages.Embed",
+                        "widgetbrowser.pages.EmbedFrame",
+                        "widgetbrowser.pages.Basic",
+                        "widgetbrowser.pages.Misc"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Clean",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Clean",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.9.0",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.9.0",
+                    "qooxdoo/qxl.formdemo": "^2.0.0",
+                    "qooxdoo/qxl.versionlabel": "^2.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2026-12-28T15:38:16Z",
+              "title": "v4.0.0",
+              "zip_url": "https://github.com/Ville-Software/ville.Clean/archive/v4.0.0.zip"
             }
           },
           "list": [
@@ -2921,7 +2988,8 @@
             "v1.0.4",
             "v1.0.5",
             "v2.0.0",
-            "v3.0.0"
+            "v3.0.0",
+            "v4.0.0"
           ]
         },
         "url": "https://api.github.com/repos/Ville-Software/ville.Clean"
@@ -3061,11 +3129,78 @@
               "published_at": "2024-04-19T00:25:46Z",
               "title": "v1.1.0",
               "zip_url": "https://github.com/Ville-Software/ville.Fluent/archive/v1.1.0.zip"
+            },
+            "v2.0.0": {
+              "comment": "# ville.Fluent v2.0.0 — Animated Menus & TabViews, 100% Dark Parity, Lean Package & Qooxdoo v7.9 / v8 Readiness\r\n\r\n> Cumulative release notes from `v1.1.0` → `v2.0.0`\r\n\r\n## Highlights\r\n\r\n### Animated Menu & TabView Mixins\r\n- **Menu appear animations (`ville.theme.MMenu`):** Added core menu entrance animation support integrated directly into the Fluent appearance layer.\r\n- **Dynamic TabView selection animations (`ville.theme.MTabView`):** Added smooth indicator transitions for TabView button selection changes.\r\n- Added scrollbar arrow asset hints (`up`, `down`, `left`, `right`) in `Appearance.js` and fixed a `source/boot/nojs.html` issue.\r\n\r\n### 100% Light & Dark Theme Token Parity\r\n- **Complete key parity across every color palette:**\r\n  - `Color.js` ↔ `ColorDark.js` (`294 / 294` keys — added missing `PaletteGreenBackground3`, `PaletteDarkOrangeBackground3`, and `PaletteRedBackground3` to `ColorDark.js`).\r\n  - `Light.js` ↔ `Dark.js` (`109 / 109` keys — added missing `NeutralStrokeAccessibleSelected` to `Dark.js`).\r\n  - `Brand1.js` ↔ `Brand1Dark.js` (`58 / 58`) and `Brand2.js` ↔ `Brand2Dark.js` (`58 / 58` — added `NeutralStrokeOnBrand*` keys to `Brand2.js`).\r\n  - Standardized Fluent 2 shadow token names (`Neutral Shadow Ambient`, `Neutral Shadow Key`, `Brand Shadow Ambient`, `Brand Shadow Key`) across Light and Dark palettes (removed mismatched `*Rest` suffixes).\r\n- **Semantic decorators across Light & Dark:** Replaced hardcoded `\"black\"`, `\"white\"`, `\"#999999\"`, and `\"#dbb1b1\"` values in `Decoration.js` (`window-button-*-icon-hover`, `white-box`, `combobox-border-invalid`, `select-column-order-hover`) with semantic tokens (`NeutralForeground1Hover`, `NeutralBackground1`, `Neutral Shadow Ambient`, `PaletteRedBorder2`).\r\n\r\n### Qooxdoo v7.9 & v8 Readiness\r\n- Updated `@qooxdoo/framework` requirement in `Manifest.json` to `^7.9.0` and aligned `Manifest.json` version to `2.0.0`.\r\n- Enabled `\"qx.data.marshal.Json.breakOnNonPojos\": true` in `compile.json`, `compile-wb.json`, and `compile-sd.json` to align with Qooxdoo v8's JSON marshalling behavior and remove console deprecation warnings.\r\n- Added dedicated `compile-wb.json` for running `qxl.widgetbrowser` alongside `compile.json` (`ville.wax`) and `compile-sd.json`.\r\n\r\n### Lean Package & Transfer to `Ville-Software`\r\n- Removed pre-built demo artifacts (`published/` — ~22 MB), helper scripts (`ville.php`, `fluentlight.json`, `fluentdark.json`), and OS metadata from `main` to keep `qx package install` downloads fast and minimal.\r\n- Transferred repository ownership from `sqville/ville.Fluent` to **`Ville-Software/ville.Fluent`** (GitHub maintains redirects from the previous URL) and updated `Manifest.json` and `readme.md`.\r\n\r\n## Upgrade / Installation\r\n\r\n```sh\r\nqx package update\r\nqx package install Ville-Software/ville.Fluent\r\n```\r\n\r\nIn your `compile.json`, select `\"theme\": \"ville.theme.Fluent\"` (light) or `\"theme\": \"ville.theme.FluentDark\"` (dark).\r\n\r\n**Full Changelog:** https://github.com/Ville-Software/ville.Fluent/compare/v1.1.0...v2.0.0",
+              "id": 501106110,
+              "manifests": [
+                {
+                  "info": {
+                    "authors": [
+                      {
+                        "email": "sqville@gmail.com",
+                        "name": "Chris Eskew"
+                      }
+                    ],
+                    "description": "A theme inspired by Microsofts Fluent UI",
+                    "homepage": "https://github.com/Ville-Software/ville.Fluent",
+                    "license": "MIT",
+                    "name": "ville.Fluent",
+                    "summary": "a theme for Qooxdoo desktop applications inspired by Microsofts Fluent UI",
+                    "version": "2.0.0"
+                  },
+                  "path": "Manifest.json",
+                  "provides": {
+                    "application": {
+                      "class": "qxl.widgetbrowser.Application",
+                      "exclude": [
+                        "qx.theme.Modern"
+                      ],
+                      "include": [
+                        "ville.theme.FluentDark",
+                        "qx.theme.Simple",
+                        "qx.theme.Classic",
+                        "qxl.widgetbrowser.pages.Tree",
+                        "qxl.widgetbrowser.pages.List",
+                        "qxl.widgetbrowser.pages.Table",
+                        "qxl.widgetbrowser.pages.Form",
+                        "qxl.widgetbrowser.pages.ToolBar",
+                        "qxl.widgetbrowser.pages.Window",
+                        "qxl.widgetbrowser.pages.Tab",
+                        "qxl.widgetbrowser.pages.Control",
+                        "qxl.widgetbrowser.pages.Embed",
+                        "qxl.widgetbrowser.pages.EmbedFrame",
+                        "qxl.widgetbrowser.pages.Basic",
+                        "qxl.widgetbrowser.pages.Misc"
+                      ],
+                      "name": "widgetbrowser",
+                      "theme": "ville.theme.Fluent",
+                      "title": "WidgetBrowser"
+                    },
+                    "class": "source/class",
+                    "encoding": "utf-8",
+                    "namespace": "ville.theme.Fluent",
+                    "resource": "source/resource",
+                    "translation": "source/translation"
+                  },
+                  "qx_versions": "^7.9.0",
+                  "requires": {
+                    "@qooxdoo/framework": "^7.9.0",
+                    "qooxdoo/qxl.formdemo": "^2.0.0",
+                    "qooxdoo/qxl.versionlabel": "^2.0.0"
+                  }
+                }
+              ],
+              "prerelease": false,
+              "published_at": "2026-12-28T15:55:32Z",
+              "title": "v2.0.0",
+              "zip_url": "https://github.com/Ville-Software/ville.Fluent/archive/v2.0.0.zip"
             }
           },
           "list": [
             "v1.0.0",
-            "v1.1.0"
+            "v1.1.0",
+            "v2.0.0"
           ]
         },
         "url": "https://api.github.com/repos/Ville-Software/ville.Fluent"
