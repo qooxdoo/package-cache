@@ -1,7 +1,7 @@
 {
   "compat": {
   },
-  "num_libraries": 593,
+  "num_libraries": 588,
   "repos": {
     "data": {
       "ITISFoundation/qx-iconfont-fontawesome5": {
@@ -7055,49 +7055,10 @@
               "title": "Version 0.6.0",
               "zip_url": "https://github.com/ergobyte/qookery/archive/v0.6.0.zip"
             },
-            "v0.7.0-pre": {
-              "comment": "",
+            "v0.7.0": {
+              "comment": "Change log:\r\n\r\n- Upgraded source code and tooling to the new nodejs-based QX compiler\r\n- New flow control statement <for-each>, helps with component repetitions in forms\r\n- Using objectid module of QX6 for component identifiers\r\n- Support for the embedded version of Google Maps\r\n- More options supported by Ace editor component\r\n- Forms automatically place focus onto the lowest tab-index component\r\n- Apache Ant is replaced by npm scripts; external libraries are automatically downloaded via compile.js\r\n- The demo and the Ace, Calendar, Maps and Rich Text extensions are now separate projects",
               "id": 16036748,
               "manifests": [
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "geonik@ergobyte.gr",
-                        "githubUser": "gnikolaidis",
-                        "name": "George Nikolaidis"
-                      },
-                      {
-                        "email": "jkarr@ergobyte.gr",
-                        "name": "Stelios Joseph Karras"
-                      },
-                      {
-                        "email": "nikoslam@ergobyte.gr",
-                        "name": "Nikos Lamprakis"
-                      }
-                    ],
-                    "description": "XML-based language for authoring Qooxdoo user interfaces.",
-                    "homepage": "http://www.qookery.org/",
-                    "license": "Apache License 2.0",
-                    "name": "Qookery",
-                    "summary": "Qookery: Declarative UI Building for Qooxdoo",
-                    "version": "0.7.0"
-                  },
-                  "path": "qookery/Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "qookery",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "type": "library"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta"
-                  }
-                },
                 {
                   "info": {
                     "authors": [
@@ -7110,186 +7071,38 @@
                         "email": "jenny@ergobyte.gr",
                         "githubUser": "jennytzen",
                         "name": "Jenny Pliatsika"
-                      },
-                      {
-                        "email": "info@bibliograph.org",
-                        "githubUser": "cboulanger",
-                        "name": "Christian Boulanger"
                       }
                     ],
-                    "homepage": "http://www.qookery.org/",
+                    "description": "XML-based language for authoring Qooxdoo user interfaces.",
+                    "homepage": "https://www.qookery.org/",
                     "license": "Apache License 2.0",
-                    "name": "Qookery Ace",
-                    "summary": "Qookery extension: Ace (Ajax.org Cloud9 Editor) integration",
+                    "name": "Qookery",
+                    "summary": "Qookery: Declarative UI Building for Qooxdoo",
                     "version": "0.7.0"
                   },
-                  "path": "qookeryace/Manifest.json",
+                  "path": "Manifest.json",
                   "provides": {
                     "class": "source/class",
                     "encoding": "utf-8",
-                    "namespace": "qookery.ace",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "type": "contribution"
+                    "namespace": "qookery",
+                    "translation": "source/translation"
                   },
-                  "qx_versions": "^6.0.0-beta",
+                  "qx_versions": "^7.0.0",
                   "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "ergobyte/qookery/qookery": ">=0.7.0"
-                  }
-                },
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "geonik@ergobyte.gr",
-                        "githubUser": "gnikolaidis",
-                        "name": "George Nikolaidis"
-                      },
-                      {
-                        "email": "jkarr@ergobyte.gr",
-                        "name": "Stelios Joseph Karras"
-                      }
-                    ],
-                    "homepage": "http://www.qookery.org/",
-                    "license": "Apache License 2.0",
-                    "name": "Qookery Calendar",
-                    "summary": "Qookery extension: FullCalendar integration",
-                    "version": "0.7.0"
-                  },
-                  "path": "qookerycalendar/Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "qookery.calendar",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "type": "contribution"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "ergobyte/qookery/qookery": ">=0.7.0"
-                  }
-                },
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "geonik@ergobyte.gr",
-                        "githubUser": "gnikolaidis",
-                        "name": "George Nikolaidis"
-                      },
-                      {
-                        "email": "jkarr@ergobyte.gr",
-                        "name": "Stelios Joseph Karras"
-                      }
-                    ],
-                    "homepage": "http://www.qookery.org/",
-                    "license": "Apache License 2.0",
-                    "name": "Qookery Maps",
-                    "summary": "Qookery extension: Google Maps integration",
-                    "version": "0.7.0"
-                  },
-                  "path": "qookerymaps/Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "qookery.maps",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "type": "contribution"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "ergobyte/qookery/qookery": ">=0.7.0"
-                  }
-                },
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "geonik@ergobyte.gr",
-                        "githubUser": "gnikolaidis",
-                        "name": "George Nikolaidis"
-                      },
-                      {
-                        "email": "jkarr@ergobyte.gr",
-                        "name": "Stelios Joseph Karras"
-                      }
-                    ],
-                    "homepage": "http://www.qookery.org/",
-                    "license": "Apache License 2.0",
-                    "name": "Qookery Mobile",
-                    "summary": "Qookery extension: Additional components for qx.ui.mobile package",
-                    "version": "0.7.0"
-                  },
-                  "path": "qookerymobile/Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "qookery.mobile",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "type": "contribution"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "ergobyte/qookery/qookery": ">=0.7.0"
-                  }
-                },
-                {
-                  "info": {
-                    "authors": [
-                      {
-                        "email": "geonik@ergobyte.gr",
-                        "githubUser": "gnikolaidis",
-                        "name": "George Nikolaidis"
-                      },
-                      {
-                        "email": "jkarr@ergobyte.gr",
-                        "name": "Stelios Joseph Karras"
-                      }
-                    ],
-                    "homepage": "http://www.qookery.org/",
-                    "license": "Apache License 2.0",
-                    "name": "Qookery Rich Text",
-                    "summary": "Qookery extension: CKEditor integration",
-                    "version": "0.7.0"
-                  },
-                  "path": "qookeryrichtext/Manifest.json",
-                  "provides": {
-                    "class": "source/class",
-                    "encoding": "utf-8",
-                    "namespace": "qookery.richtext",
-                    "resource": "source/resource",
-                    "translation": "source/translation",
-                    "type": "contribution"
-                  },
-                  "qx_versions": "^6.0.0-beta",
-                  "requires": {
-                    "@qooxdoo/compiler": "^1.0.0-beta",
-                    "@qooxdoo/framework": "^6.0.0-beta",
-                    "ergobyte/qookery/qookery": ">=0.7.0"
+                    "@qooxdoo/framework": "^7.0.0"
                   }
                 }
               ],
-              "prerelease": true,
+              "prerelease": false,
               "published_at": "2019-03-11T15:07:15Z",
-              "title": "Next version pre-release",
-              "zip_url": "https://github.com/ergobyte/qookery/archive/v0.7.0-pre.zip"
+              "title": "Version 0.7.0",
+              "zip_url": "https://github.com/ergobyte/qookery/archive/v0.7.0.zip"
             }
           },
           "list": [
             "v0.5.0",
             "v0.6.0",
-            "v0.7.0-pre"
+            "v0.7.0"
           ]
         },
         "url": "https://api.github.com/repos/ergobyte/qookery"
